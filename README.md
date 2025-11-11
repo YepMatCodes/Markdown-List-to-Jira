@@ -39,13 +39,14 @@ Use only in disposable/test projects. You must supply the board id.
 python main.py --delete-all-on-board 123 --verbose
 ```
 
-Warnings:
+#### Warnings
 - This is irreversible. Issues are deleted, not moved to trash.
 - Board results are driven by its filter; verify the board shows only issues you intend to delete.
 - Ensure your API user has permission to delete issues.
 - Command is blocked unless `UNSAFE=true` is set in your `.env`. Any other value (or missing var) prevents execution.
 - Before deletion, the tool will display the board name and project key(s) and prompt for confirmation `(y/n)`.
-```
+
+### Notes
 
 - Top-level bullets become Tasks; nested bullets become Sub-tasks.
 - Items marked `[x]` attempt to transition to a Done-category status.
@@ -86,7 +87,7 @@ See `examples/checklist.example.md` for a minimal sample input. Provide your own
 
 Add a `.gitignore` to avoid committing local/secret files:
 
-```
+```gitignore
 .env
 .venv/
 __pycache__/
