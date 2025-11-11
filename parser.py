@@ -59,3 +59,4 @@ def parse_markdown_checklist(md: str) -> List[Item]:
         date = m.group("date")
         items.append(Item(level=level, checked=checked, text=clean, date=date))
     return items
+
